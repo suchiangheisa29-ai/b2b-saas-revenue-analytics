@@ -1,0 +1,351 @@
+deal_id,lead_source,region,industry,deal_stage,annual_contract_value_usd,discount_pct,created_date,closed_date,sales_rep
+DL-2001,Inbound Organic,MEA,EdTech,Closed Lost,24000,15,2026-06-29,2026-07-15,David_T
+DL-2002,Partner Referral,MEA,Logistics,Closed Lost,6000,0,2026-01-13,2026-04-16,David_T
+DL-2003,Outbound SDR,Europe,Manufacturing,Closed Lost,12000,0,2026-09-09,2026-10-06,Sofia_G
+DL-2004,Paid Search,APAC,E-Commerce,Closed Won,48000,0,2026-05-28,2026-08-08,David_T
+DL-2005,Paid Search,MEA,HealthTech,Closed Lost,6000,5,2026-05-08,2026-05-25,Rohan_D
+DL-2006,Inbound Organic,Europe,E-Commerce,Closed Won,12000,15,2026-10-25,2027-01-19,David_T
+DL-2007,Paid Search,MEA,FinTech,Closed Won,150000,0,2026-05-02,2026-07-14,Rohan_D
+DL-2008,Paid Search,Europe,HealthTech,Closed Lost,48000,5,2026-05-09,2026-06-23,Rohan_D
+DL-2009,Outbound SDR,Europe,Manufacturing,Proposal Sent,96000,0,2026-10-03,,Sofia_G
+DL-2010,Partner Referral,North America,Logistics,Closed Won,12000,10,2026-11-26,2027-01-19,Sofia_G
+DL-2011,Outbound SDR,MEA,Manufacturing,Discovery,48000,15,2026-09-07,,Rohan_D
+DL-2012,Paid Search,APAC,E-Commerce,Closed Won,12000,10,2026-11-16,2027-01-06,Rohan_D
+DL-2013,Inbound Organic,APAC,Logistics,Proposal Sent,6000,10,2026-03-10,,David_T
+DL-2014,Partner Referral,APAC,Manufacturing,Negotiation,48000,10,2026-08-12,,Rohan_D
+DL-2015,Partner Referral,APAC,HealthTech,Closed Lost,24000,10,2026-04-02,2026-06-15,David_T
+DL-2016,Outbound SDR,North America,Manufacturing,Closed Lost,12000,25,2026-03-03,2026-04-03,David_T
+DL-2017,Outbound SDR,North America,HealthTech,Proposal Sent,24000,0,2026-09-23,,Sofia_G
+DL-2018,Paid Search,North America,FinTech,Closed Lost,12000,0,2026-04-23,2026-05-06,David_T
+DL-2019,Product-Led,Europe,Logistics,Closed Lost,6000,0,2026-05-27,2026-08-29,Rohan_D
+DL-2020,Paid Search,MEA,E-Commerce,Closed Won,24000,25,2026-08-08,2026-10-02,Meera_V
+DL-2021,Inbound Organic,North America,Logistics,Closed Won,6000,5,2026-02-21,2026-04-07,Meera_V
+DL-2022,Product-Led,Europe,HealthTech,Closed Won,6000,0,2026-06-09,2026-07-23,Sofia_G
+DL-2023,Inbound Organic,MEA,Manufacturing,Closed Lost,6000,10,2026-01-05,2026-03-28,David_T
+DL-2024,Outbound SDR,APAC,FinTech,Closed Won,6000,0,2026-01-15,2026-02-16,Sofia_G
+DL-2025,Paid Search,Europe,Logistics,Discovery,12000,5,2026-03-24,,David_T
+DL-2026,Product-Led,APAC,Manufacturing,Closed Won,6000,5,2026-06-07,2026-07-23,Rohan_D
+DL-2027,Paid Search,APAC,FinTech,Closed Lost,96000,25,2026-09-03,2026-10-03,Rohan_D
+DL-2028,Partner Referral,MEA,Logistics,Closed Won,12000,10,2026-07-23,2026-10-09,Rohan_D
+DL-2029,Paid Search,MEA,Manufacturing,Closed Won,150000,5,2026-07-09,2026-08-05,David_T
+DL-2030,Partner Referral,MEA,HealthTech,Closed Won,12000,20,2026-01-06,2026-04-02,Sofia_G
+DL-2031,Paid Search,North America,Logistics,Closed Won,12000,5,2026-10-16,2026-12-23,Sofia_G
+DL-2032,Partner Referral,North America,Logistics,Closed Lost,48000,0,2026-04-19,2026-07-15,David_T
+DL-2033,Inbound Organic,Europe,HealthTech,Proposal Sent,12000,0,2026-09-02,,David_T
+DL-2034,Outbound SDR,Europe,HealthTech,Discovery,12000,10,2026-07-09,,Meera_V
+DL-2035,Product-Led,APAC,FinTech,Negotiation,96000,5,2026-03-28,,Sofia_G
+DL-2036,Paid Search,APAC,Logistics,Negotiation,48000,5,2026-01-22,,David_T
+DL-2037,Product-Led,Europe,EdTech,Closed Lost,6000,25,2026-10-31,2027-01-29,Sofia_G
+DL-2038,Outbound SDR,MEA,Manufacturing,Closed Lost,96000,5,2026-06-25,2026-09-11,David_T
+DL-2039,Inbound Organic,MEA,Logistics,Closed Won,24000,10,2026-08-01,2026-10-09,Meera_V
+DL-2040,Product-Led,North America,Manufacturing,Closed Lost,24000,10,2026-10-25,2026-11-21,Rohan_D
+DL-2041,Outbound SDR,Europe,FinTech,Closed Lost,12000,10,2026-09-03,2026-12-06,Meera_V
+DL-2042,Inbound Organic,MEA,Manufacturing,Closed Lost,6000,10,2026-04-18,2026-05-07,Rohan_D
+DL-2043,Paid Search,MEA,EdTech,Negotiation,12000,15,2026-07-22,,Rohan_D
+DL-2044,Partner Referral,MEA,FinTech,Discovery,6000,0,2026-03-27,,Sofia_G
+DL-2045,Outbound SDR,APAC,EdTech,Discovery,6000,15,2026-01-16,,Rohan_D
+DL-2046,Partner Referral,North America,EdTech,Closed Lost,24000,5,2026-04-23,2026-06-13,Meera_V
+DL-2047,Product-Led,MEA,E-Commerce,Closed Lost,12000,0,2026-09-19,2026-11-27,David_T
+DL-2048,Product-Led,APAC,EdTech,Closed Lost,12000,0,2026-04-21,2026-07-06,David_T
+DL-2049,Partner Referral,Europe,EdTech,Closed Lost,24000,10,2026-09-24,2026-10-11,Sofia_G
+DL-2050,Partner Referral,North America,EdTech,Closed Lost,6000,0,2026-07-30,2026-09-17,Meera_V
+DL-2051,Product-Led,North America,FinTech,Closed Lost,48000,5,2026-06-15,2026-09-15,Rohan_D
+DL-2052,Paid Search,APAC,Manufacturing,Closed Won,48000,10,2026-03-10,2026-04-09,David_T
+DL-2053,Product-Led,Europe,Logistics,Closed Lost,6000,10,2026-02-13,2026-04-19,David_T
+DL-2054,Paid Search,APAC,Manufacturing,Proposal Sent,12000,0,2026-09-04,,Meera_V
+DL-2055,Outbound SDR,Europe,Logistics,Closed Lost,96000,0,2026-11-03,2027-01-14,David_T
+DL-2056,Product-Led,APAC,HealthTech,Negotiation,24000,0,2026-02-21,,Sofia_G
+DL-2057,Inbound Organic,Europe,Logistics,Closed Lost,6000,0,2026-09-12,2026-11-03,Sofia_G
+DL-2058,Paid Search,APAC,Manufacturing,Closed Won,6000,0,2026-08-31,2026-10-30,Sofia_G
+DL-2059,Inbound Organic,Europe,E-Commerce,Closed Lost,12000,10,2026-01-08,2026-02-15,David_T
+DL-2060,Product-Led,MEA,EdTech,Closed Lost,48000,0,2026-02-22,2026-04-05,Meera_V
+DL-2061,Partner Referral,North America,Manufacturing,Closed Lost,6000,10,2026-02-03,2026-03-03,Sofia_G
+DL-2062,Outbound SDR,APAC,HealthTech,Closed Lost,24000,15,2026-11-13,2026-12-02,David_T
+DL-2063,Paid Search,APAC,Logistics,Closed Lost,6000,5,2026-09-29,2026-11-01,David_T
+DL-2064,Product-Led,North America,HealthTech,Closed Lost,48000,0,2026-07-14,2026-09-24,Sofia_G
+DL-2065,Partner Referral,APAC,Manufacturing,Closed Lost,48000,0,2026-03-20,2026-05-30,Meera_V
+DL-2066,Partner Referral,APAC,Manufacturing,Closed Won,6000,5,2026-03-23,2026-04-06,Sofia_G
+DL-2067,Outbound SDR,Europe,EdTech,Closed Won,6000,5,2026-04-27,2026-07-27,Sofia_G
+DL-2068,Paid Search,Europe,Logistics,Closed Won,96000,5,2026-02-18,2026-03-13,David_T
+DL-2069,Product-Led,North America,EdTech,Closed Lost,6000,0,2026-09-30,2026-12-08,Sofia_G
+DL-2070,Product-Led,MEA,HealthTech,Discovery,12000,10,2026-09-11,,Rohan_D
+DL-2071,Partner Referral,APAC,Logistics,Closed Lost,6000,5,2026-05-30,2026-07-06,Sofia_G
+DL-2072,Partner Referral,MEA,EdTech,Discovery,12000,10,2026-05-01,,David_T
+DL-2073,Outbound SDR,MEA,Manufacturing,Proposal Sent,48000,0,2026-09-11,,Rohan_D
+DL-2074,Inbound Organic,APAC,E-Commerce,Closed Lost,12000,15,2026-07-12,2026-07-30,Rohan_D
+DL-2075,Partner Referral,MEA,Manufacturing,Negotiation,12000,15,2026-09-16,,David_T
+DL-2076,Product-Led,North America,Manufacturing,Closed Won,24000,0,2026-06-17,2026-09-04,Sofia_G
+DL-2077,Outbound SDR,MEA,Logistics,Discovery,12000,20,2026-10-24,,Sofia_G
+DL-2078,Partner Referral,North America,Manufacturing,Closed Won,12000,10,2026-08-07,2026-09-26,David_T
+DL-2079,Product-Led,Europe,FinTech,Closed Lost,6000,5,2026-07-18,2026-09-17,Sofia_G
+DL-2080,Outbound SDR,North America,FinTech,Closed Lost,6000,0,2026-03-09,2026-05-03,Sofia_G
+DL-2081,Product-Led,APAC,EdTech,Closed Lost,12000,10,2026-07-11,2026-08-08,Sofia_G
+DL-2082,Paid Search,North America,FinTech,Proposal Sent,6000,5,2026-05-14,,Rohan_D
+DL-2083,Paid Search,Europe,EdTech,Closed Won,24000,15,2026-10-25,2027-01-15,David_T
+DL-2084,Paid Search,APAC,HealthTech,Closed Lost,24000,0,2026-10-19,2027-01-13,Meera_V
+DL-2085,Product-Led,APAC,FinTech,Negotiation,12000,5,2026-08-10,,Sofia_G
+DL-2086,Inbound Organic,Europe,Manufacturing,Closed Lost,24000,5,2026-06-20,2026-08-21,Rohan_D
+DL-2087,Outbound SDR,Europe,Manufacturing,Closed Lost,24000,0,2026-05-23,2026-07-05,Rohan_D
+DL-2088,Outbound SDR,Europe,E-Commerce,Closed Lost,6000,5,2026-09-08,2026-09-21,Meera_V
+DL-2089,Inbound Organic,Europe,Logistics,Closed Lost,6000,10,2026-11-19,2027-01-06,Sofia_G
+DL-2090,Partner Referral,MEA,FinTech,Closed Won,24000,0,2026-01-31,2026-04-14,Meera_V
+DL-2091,Outbound SDR,MEA,Logistics,Closed Won,48000,5,2026-01-20,2026-03-23,Sofia_G
+DL-2092,Outbound SDR,Europe,Logistics,Negotiation,48000,5,2026-01-24,,Meera_V
+DL-2093,Inbound Organic,APAC,FinTech,Closed Won,6000,15,2026-07-27,2026-09-02,Meera_V
+DL-2094,Product-Led,MEA,EdTech,Closed Lost,24000,5,2026-04-22,2026-06-22,David_T
+DL-2095,Partner Referral,North America,HealthTech,Proposal Sent,12000,0,2026-08-09,,Sofia_G
+DL-2096,Inbound Organic,MEA,E-Commerce,Proposal Sent,48000,0,2026-09-28,,David_T
+DL-2097,Paid Search,Europe,Manufacturing,Closed Won,96000,5,2026-10-18,2026-12-30,Meera_V
+DL-2098,Partner Referral,Europe,Logistics,Closed Won,12000,0,2026-01-30,2026-04-20,Rohan_D
+DL-2099,Product-Led,Europe,FinTech,Closed Lost,24000,15,2026-10-19,2026-12-22,Sofia_G
+DL-2100,Product-Led,MEA,FinTech,Closed Won,6000,20,2026-01-04,2026-02-14,Meera_V
+DL-2101,Partner Referral,Europe,E-Commerce,Closed Lost,48000,0,2026-10-10,2026-12-29,David_T
+DL-2102,Outbound SDR,MEA,FinTech,Discovery,6000,0,2026-07-09,,Sofia_G
+DL-2103,Outbound SDR,APAC,HealthTech,Closed Won,6000,5,2026-06-01,2026-08-28,Sofia_G
+DL-2104,Inbound Organic,Europe,EdTech,Discovery,96000,15,2026-01-16,,Rohan_D
+DL-2105,Partner Referral,Europe,HealthTech,Negotiation,48000,0,2026-10-21,,David_T
+DL-2106,Outbound SDR,APAC,Manufacturing,Closed Lost,6000,5,2026-03-15,2026-05-22,Sofia_G
+DL-2107,Outbound SDR,APAC,EdTech,Proposal Sent,24000,15,2026-04-03,,Sofia_G
+DL-2108,Inbound Organic,Europe,EdTech,Closed Lost,96000,0,2026-08-24,2026-11-01,Meera_V
+DL-2109,Product-Led,Europe,FinTech,Closed Lost,150000,20,2026-02-20,2026-03-06,David_T
+DL-2110,Partner Referral,North America,E-Commerce,Discovery,12000,5,2026-09-14,,Rohan_D
+DL-2111,Paid Search,North America,EdTech,Closed Won,6000,15,2026-05-05,2026-05-25,Meera_V
+DL-2112,Inbound Organic,North America,EdTech,Negotiation,12000,15,2026-06-21,,Meera_V
+DL-2113,Partner Referral,MEA,E-Commerce,Closed Won,12000,25,2026-01-20,2026-03-03,Rohan_D
+DL-2114,Outbound SDR,North America,Logistics,Closed Lost,150000,10,2026-10-27,2027-01-20,Sofia_G
+DL-2115,Paid Search,Europe,HealthTech,Closed Lost,96000,5,2026-04-07,2026-05-05,Rohan_D
+DL-2116,Paid Search,MEA,HealthTech,Closed Lost,6000,15,2026-07-24,2026-09-10,Sofia_G
+DL-2117,Product-Led,North America,E-Commerce,Closed Won,6000,10,2026-11-19,2027-01-22,Meera_V
+DL-2118,Product-Led,North America,EdTech,Closed Won,48000,20,2026-05-09,2026-07-22,David_T
+DL-2119,Product-Led,Europe,E-Commerce,Closed Won,96000,15,2026-09-17,2026-10-23,Rohan_D
+DL-2120,Inbound Organic,North America,Manufacturing,Closed Won,150000,20,2026-11-17,2027-01-07,David_T
+DL-2121,Paid Search,North America,FinTech,Proposal Sent,48000,10,2026-10-31,,Rohan_D
+DL-2122,Outbound SDR,North America,Logistics,Proposal Sent,12000,10,2026-07-12,,Meera_V
+DL-2123,Partner Referral,North America,HealthTech,Proposal Sent,24000,0,2026-08-25,,David_T
+DL-2124,Partner Referral,MEA,HealthTech,Negotiation,150000,0,2026-11-21,,Sofia_G
+DL-2125,Product-Led,North America,FinTech,Closed Won,12000,10,2026-06-25,2026-07-29,Sofia_G
+DL-2126,Paid Search,MEA,Manufacturing,Closed Lost,96000,10,2026-04-18,2026-06-01,Rohan_D
+DL-2127,Partner Referral,APAC,FinTech,Closed Won,150000,20,2026-08-29,2026-11-19,David_T
+DL-2128,Inbound Organic,North America,Logistics,Closed Lost,6000,5,2026-01-11,2026-03-31,David_T
+DL-2129,Product-Led,APAC,E-Commerce,Discovery,150000,0,2026-06-23,,Sofia_G
+DL-2130,Paid Search,MEA,HealthTech,Discovery,96000,0,2026-03-11,,Rohan_D
+DL-2131,Paid Search,Europe,E-Commerce,Negotiation,24000,5,2026-08-01,,David_T
+DL-2132,Outbound SDR,Europe,HealthTech,Proposal Sent,12000,5,2026-07-02,,Meera_V
+DL-2133,Product-Led,North America,Manufacturing,Closed Lost,6000,0,2026-11-26,2026-12-14,Rohan_D
+DL-2134,Inbound Organic,MEA,E-Commerce,Closed Lost,12000,20,2026-09-21,2026-12-20,David_T
+DL-2135,Product-Led,Europe,Logistics,Closed Won,150000,10,2026-05-14,2026-06-26,Rohan_D
+DL-2136,Inbound Organic,North America,FinTech,Closed Lost,12000,0,2026-01-24,2026-04-15,Meera_V
+DL-2137,Partner Referral,MEA,EdTech,Discovery,48000,10,2026-02-01,,Meera_V
+DL-2138,Paid Search,North America,Logistics,Discovery,12000,0,2026-03-31,,Rohan_D
+DL-2139,Inbound Organic,MEA,Logistics,Closed Lost,96000,0,2026-05-08,2026-07-16,David_T
+DL-2140,Paid Search,MEA,FinTech,Negotiation,6000,10,2026-02-15,,Meera_V
+DL-2141,Inbound Organic,North America,EdTech,Closed Won,6000,0,2026-03-29,2026-06-03,David_T
+DL-2142,Partner Referral,Europe,EdTech,Closed Lost,48000,10,2026-01-04,2026-03-31,Sofia_G
+DL-2143,Paid Search,Europe,EdTech,Negotiation,48000,0,2026-08-22,,Meera_V
+DL-2144,Outbound SDR,Europe,Logistics,Proposal Sent,48000,0,2026-07-23,,Rohan_D
+DL-2145,Product-Led,North America,Manufacturing,Closed Lost,6000,25,2026-02-17,2026-04-30,Meera_V
+DL-2146,Outbound SDR,APAC,FinTech,Closed Lost,96000,10,2026-02-18,2026-04-25,Sofia_G
+DL-2147,Paid Search,Europe,HealthTech,Closed Lost,12000,10,2026-01-07,2026-03-28,Meera_V
+DL-2148,Paid Search,APAC,FinTech,Closed Won,6000,0,2026-10-09,2026-12-11,Rohan_D
+DL-2149,Product-Led,APAC,Manufacturing,Closed Lost,48000,10,2026-01-14,2026-04-17,Meera_V
+DL-2150,Product-Led,MEA,HealthTech,Proposal Sent,24000,0,2026-01-03,,Rohan_D
+DL-2151,Product-Led,MEA,Logistics,Closed Won,6000,20,2026-06-04,2026-08-18,Sofia_G
+DL-2152,Inbound Organic,MEA,E-Commerce,Closed Won,48000,0,2026-08-04,2026-10-20,Sofia_G
+DL-2153,Paid Search,North America,Logistics,Closed Won,24000,10,2026-07-17,2026-10-09,Meera_V
+DL-2154,Inbound Organic,APAC,Logistics,Closed Lost,12000,20,2026-03-02,2026-05-21,Rohan_D
+DL-2155,Outbound SDR,Europe,Manufacturing,Proposal Sent,48000,0,2026-05-05,,Meera_V
+DL-2156,Partner Referral,North America,E-Commerce,Negotiation,24000,20,2026-07-12,,Meera_V
+DL-2157,Partner Referral,North America,E-Commerce,Closed Won,96000,20,2026-07-26,2026-08-07,Meera_V
+DL-2158,Partner Referral,Europe,Logistics,Closed Lost,24000,0,2026-10-21,2027-01-15,David_T
+DL-2159,Paid Search,APAC,EdTech,Closed Won,150000,20,2026-07-14,2026-07-26,Sofia_G
+DL-2160,Outbound SDR,MEA,EdTech,Closed Won,96000,5,2026-01-27,2026-04-14,David_T
+DL-2161,Partner Referral,North America,HealthTech,Negotiation,6000,0,2026-07-25,,David_T
+DL-2162,Paid Search,North America,Manufacturing,Closed Lost,24000,5,2026-10-23,2026-11-13,David_T
+DL-2163,Partner Referral,Europe,E-Commerce,Closed Won,24000,10,2026-10-09,2026-12-28,David_T
+DL-2164,Inbound Organic,Europe,HealthTech,Closed Lost,150000,0,2026-06-20,2026-07-08,Meera_V
+DL-2165,Paid Search,MEA,Manufacturing,Closed Won,12000,5,2026-04-25,2026-05-29,Rohan_D
+DL-2166,Outbound SDR,MEA,HealthTech,Closed Won,24000,15,2026-02-09,2026-03-09,Sofia_G
+DL-2167,Product-Led,North America,Manufacturing,Closed Lost,24000,0,2026-06-10,2026-08-06,Rohan_D
+DL-2168,Product-Led,North America,E-Commerce,Proposal Sent,24000,20,2026-08-22,,Sofia_G
+DL-2169,Inbound Organic,Europe,HealthTech,Closed Lost,6000,0,2026-08-11,2026-09-09,Sofia_G
+DL-2170,Inbound Organic,MEA,Logistics,Proposal Sent,12000,15,2026-10-19,,Sofia_G
+DL-2171,Product-Led,Europe,E-Commerce,Negotiation,96000,5,2026-02-08,,Meera_V
+DL-2172,Inbound Organic,APAC,HealthTech,Proposal Sent,12000,20,2026-05-03,,Meera_V
+DL-2173,Paid Search,North America,HealthTech,Closed Lost,12000,0,2026-03-24,2026-05-08,Rohan_D
+DL-2174,Outbound SDR,North America,FinTech,Proposal Sent,6000,10,2026-05-03,,Rohan_D
+DL-2175,Product-Led,North America,FinTech,Closed Lost,12000,5,2026-05-13,2026-07-21,Rohan_D
+DL-2176,Inbound Organic,MEA,EdTech,Discovery,48000,20,2026-09-07,,David_T
+DL-2177,Outbound SDR,APAC,HealthTech,Closed Lost,12000,15,2026-09-03,2026-12-02,Meera_V
+DL-2178,Product-Led,MEA,EdTech,Discovery,6000,5,2026-10-16,,Meera_V
+DL-2179,Inbound Organic,Europe,E-Commerce,Closed Lost,12000,10,2026-05-13,2026-07-13,David_T
+DL-2180,Paid Search,North America,Manufacturing,Closed Lost,12000,5,2026-08-06,2026-08-25,Rohan_D
+DL-2181,Product-Led,APAC,FinTech,Closed Lost,48000,15,2026-11-10,2026-11-22,Rohan_D
+DL-2182,Inbound Organic,Europe,FinTech,Proposal Sent,6000,25,2026-05-31,,Sofia_G
+DL-2183,Outbound SDR,APAC,FinTech,Proposal Sent,6000,0,2026-11-24,,Rohan_D
+DL-2184,Outbound SDR,APAC,E-Commerce,Discovery,96000,0,2026-06-05,,David_T
+DL-2185,Inbound Organic,Europe,EdTech,Closed Lost,150000,0,2026-01-07,2026-03-15,Meera_V
+DL-2186,Inbound Organic,Europe,HealthTech,Closed Lost,24000,0,2026-06-24,2026-08-12,Sofia_G
+DL-2187,Inbound Organic,MEA,FinTech,Closed Lost,12000,15,2026-03-08,2026-05-18,Rohan_D
+DL-2188,Paid Search,MEA,Manufacturing,Closed Won,6000,10,2026-04-25,2026-05-17,Rohan_D
+DL-2189,Paid Search,MEA,Manufacturing,Negotiation,6000,10,2026-01-17,,Rohan_D
+DL-2190,Inbound Organic,APAC,FinTech,Proposal Sent,24000,10,2026-01-04,,Rohan_D
+DL-2191,Paid Search,APAC,Logistics,Closed Lost,6000,25,2026-04-13,2026-05-27,Rohan_D
+DL-2192,Inbound Organic,North America,HealthTech,Closed Lost,48000,5,2026-03-15,2026-06-10,Meera_V
+DL-2193,Product-Led,APAC,Logistics,Closed Won,96000,0,2026-11-01,2026-11-21,Meera_V
+DL-2194,Partner Referral,MEA,E-Commerce,Proposal Sent,48000,0,2026-09-05,,David_T
+DL-2195,Outbound SDR,Europe,FinTech,Closed Lost,150000,0,2026-02-05,2026-02-20,Meera_V
+DL-2196,Outbound SDR,APAC,FinTech,Proposal Sent,12000,5,2026-04-09,,David_T
+DL-2197,Partner Referral,Europe,Logistics,Discovery,6000,0,2026-05-27,,Sofia_G
+DL-2198,Outbound SDR,MEA,Manufacturing,Discovery,6000,10,2026-07-11,,Meera_V
+DL-2199,Product-Led,APAC,EdTech,Closed Won,24000,5,2026-10-29,2027-01-27,David_T
+DL-2200,Paid Search,MEA,Manufacturing,Closed Lost,150000,10,2026-03-23,2026-04-05,David_T
+DL-2201,Outbound SDR,Europe,Logistics,Closed Lost,6000,0,2026-03-23,2026-05-25,David_T
+DL-2202,Partner Referral,APAC,EdTech,Closed Won,24000,10,2026-01-01,2026-02-20,Rohan_D
+DL-2203,Partner Referral,MEA,EdTech,Discovery,96000,0,2026-07-30,,Rohan_D
+DL-2204,Inbound Organic,Europe,HealthTech,Closed Lost,96000,5,2026-08-30,2026-11-03,Sofia_G
+DL-2205,Outbound SDR,Europe,E-Commerce,Proposal Sent,48000,0,2026-01-02,,Sofia_G
+DL-2206,Partner Referral,North America,EdTech,Closed Won,12000,5,2026-05-07,2026-07-20,Rohan_D
+DL-2207,Outbound SDR,Europe,FinTech,Proposal Sent,24000,5,2026-07-09,,Meera_V
+DL-2208,Paid Search,MEA,Logistics,Closed Lost,6000,10,2026-08-04,2026-10-19,Rohan_D
+DL-2209,Paid Search,North America,EdTech,Discovery,6000,10,2026-08-06,,Sofia_G
+DL-2210,Product-Led,North America,E-Commerce,Closed Won,12000,10,2026-03-22,2026-05-20,David_T
+DL-2211,Partner Referral,Europe,EdTech,Closed Lost,6000,10,2026-08-30,2026-09-29,David_T
+DL-2212,Paid Search,Europe,Logistics,Closed Won,24000,0,2026-03-10,2026-06-05,David_T
+DL-2213,Product-Led,North America,FinTech,Proposal Sent,48000,10,2026-10-26,,Rohan_D
+DL-2214,Outbound SDR,North America,Logistics,Closed Lost,24000,10,2026-01-24,2026-03-09,Meera_V
+DL-2215,Paid Search,North America,HealthTech,Closed Lost,150000,0,2026-05-06,2026-06-07,Sofia_G
+DL-2216,Product-Led,Europe,Logistics,Closed Lost,12000,10,2026-08-28,2026-11-09,David_T
+DL-2217,Paid Search,North America,HealthTech,Closed Won,6000,5,2026-09-26,2026-10-08,Sofia_G
+DL-2218,Paid Search,Europe,FinTech,Proposal Sent,12000,5,2026-04-18,,Meera_V
+DL-2219,Partner Referral,MEA,Manufacturing,Closed Won,6000,15,2026-08-26,2026-09-11,David_T
+DL-2220,Paid Search,MEA,Logistics,Closed Lost,12000,5,2026-07-17,2026-08-04,Meera_V
+DL-2221,Partner Referral,Europe,Logistics,Closed Won,96000,5,2026-07-06,2026-08-27,David_T
+DL-2222,Outbound SDR,APAC,Manufacturing,Closed Won,12000,5,2026-05-23,2026-08-21,Meera_V
+DL-2223,Outbound SDR,APAC,HealthTech,Closed Lost,6000,0,2026-10-19,2026-11-29,Rohan_D
+DL-2224,Outbound SDR,Europe,Logistics,Proposal Sent,6000,25,2026-05-10,,Sofia_G
+DL-2225,Partner Referral,Europe,Logistics,Closed Lost,48000,0,2026-06-02,2026-07-26,David_T
+DL-2226,Product-Led,Europe,EdTech,Closed Lost,150000,0,2026-09-15,2026-11-08,Meera_V
+DL-2227,Partner Referral,Europe,EdTech,Closed Lost,12000,0,2026-10-07,2026-12-10,Rohan_D
+DL-2228,Partner Referral,APAC,EdTech,Closed Lost,96000,0,2026-07-02,2026-09-12,Rohan_D
+DL-2229,Inbound Organic,MEA,EdTech,Closed Won,6000,10,2026-06-21,2026-08-18,Meera_V
+DL-2230,Product-Led,MEA,EdTech,Closed Won,6000,0,2026-08-07,2026-10-02,Sofia_G
+DL-2231,Outbound SDR,North America,EdTech,Closed Won,12000,10,2026-06-22,2026-08-04,Rohan_D
+DL-2232,Paid Search,North America,EdTech,Closed Lost,96000,0,2026-05-21,2026-08-12,Rohan_D
+DL-2233,Partner Referral,Europe,E-Commerce,Closed Lost,24000,15,2026-01-26,2026-02-17,Rohan_D
+DL-2234,Paid Search,Europe,HealthTech,Closed Lost,96000,0,2026-03-28,2026-05-06,Rohan_D
+DL-2235,Inbound Organic,MEA,E-Commerce,Closed Won,24000,5,2026-05-23,2026-08-01,Rohan_D
+DL-2236,Outbound SDR,North America,E-Commerce,Closed Lost,6000,15,2026-02-10,2026-03-12,Rohan_D
+DL-2237,Partner Referral,MEA,EdTech,Negotiation,48000,0,2026-09-12,,Sofia_G
+DL-2238,Product-Led,APAC,HealthTech,Negotiation,96000,10,2026-09-26,,Meera_V
+DL-2239,Paid Search,North America,E-Commerce,Closed Won,12000,5,2026-02-26,2026-05-28,Meera_V
+DL-2240,Inbound Organic,North America,FinTech,Closed Lost,48000,20,2026-01-04,2026-03-07,Meera_V
+DL-2241,Inbound Organic,MEA,HealthTech,Closed Won,6000,25,2026-01-27,2026-02-15,Sofia_G
+DL-2242,Inbound Organic,MEA,Logistics,Proposal Sent,24000,10,2026-09-03,,Rohan_D
+DL-2243,Inbound Organic,Europe,FinTech,Negotiation,12000,10,2026-05-28,,Rohan_D
+DL-2244,Paid Search,MEA,E-Commerce,Closed Won,12000,10,2026-08-18,2026-09-11,Meera_V
+DL-2245,Inbound Organic,North America,HealthTech,Proposal Sent,12000,25,2026-08-11,,Sofia_G
+DL-2246,Outbound SDR,Europe,EdTech,Discovery,12000,10,2026-04-06,,Sofia_G
+DL-2247,Inbound Organic,MEA,HealthTech,Closed Won,6000,0,2026-06-09,2026-08-12,David_T
+DL-2248,Outbound SDR,APAC,E-Commerce,Closed Won,24000,10,2026-03-30,2026-06-01,Sofia_G
+DL-2249,Product-Led,APAC,FinTech,Closed Lost,12000,0,2026-05-05,2026-07-25,Sofia_G
+DL-2250,Inbound Organic,North America,Logistics,Closed Won,6000,0,2026-01-31,2026-03-21,Sofia_G
+DL-2251,Product-Led,Europe,Manufacturing,Closed Won,48000,10,2026-02-04,2026-03-08,Sofia_G
+DL-2252,Paid Search,Europe,E-Commerce,Proposal Sent,12000,0,2026-03-12,,Meera_V
+DL-2253,Outbound SDR,MEA,FinTech,Closed Lost,24000,0,2026-09-28,2026-10-18,Rohan_D
+DL-2254,Inbound Organic,MEA,E-Commerce,Closed Lost,12000,15,2026-07-31,2026-08-30,Rohan_D
+DL-2255,Outbound SDR,APAC,E-Commerce,Closed Won,48000,5,2026-03-15,2026-05-08,Meera_V
+DL-2256,Product-Led,Europe,Manufacturing,Closed Won,6000,0,2026-03-05,2026-05-29,David_T
+DL-2257,Inbound Organic,North America,FinTech,Negotiation,48000,0,2026-10-12,,Sofia_G
+DL-2258,Outbound SDR,Europe,FinTech,Closed Won,24000,10,2026-08-28,2026-11-14,Meera_V
+DL-2259,Outbound SDR,MEA,E-Commerce,Closed Lost,24000,0,2026-07-22,2026-08-21,Sofia_G
+DL-2260,Product-Led,North America,HealthTech,Discovery,48000,5,2026-03-26,,Meera_V
+DL-2261,Paid Search,North America,FinTech,Closed Lost,6000,0,2026-02-11,2026-05-04,Sofia_G
+DL-2262,Product-Led,MEA,Manufacturing,Closed Won,24000,20,2026-06-12,2026-07-10,Sofia_G
+DL-2263,Product-Led,North America,EdTech,Closed Lost,6000,10,2026-08-14,2026-10-15,Sofia_G
+DL-2264,Inbound Organic,APAC,E-Commerce,Closed Won,12000,0,2026-01-12,2026-03-07,Meera_V
+DL-2265,Product-Led,MEA,HealthTech,Closed Lost,12000,0,2026-11-06,2027-01-25,Rohan_D
+DL-2266,Inbound Organic,APAC,Manufacturing,Closed Won,6000,5,2026-10-03,2026-10-15,Meera_V
+DL-2267,Product-Led,Europe,EdTech,Closed Lost,150000,5,2026-05-04,2026-05-21,Rohan_D
+DL-2268,Outbound SDR,North America,FinTech,Closed Won,12000,0,2026-05-09,2026-05-23,Rohan_D
+DL-2269,Partner Referral,Europe,E-Commerce,Negotiation,6000,10,2026-04-11,,Sofia_G
+DL-2270,Product-Led,North America,E-Commerce,Closed Lost,12000,0,2026-02-14,2026-05-17,Rohan_D
+DL-2271,Inbound Organic,Europe,Logistics,Closed Lost,6000,15,2026-07-26,2026-08-16,David_T
+DL-2272,Paid Search,APAC,HealthTech,Closed Won,6000,5,2026-06-21,2026-08-23,Rohan_D
+DL-2273,Partner Referral,MEA,E-Commerce,Closed Lost,12000,10,2026-04-28,2026-06-30,David_T
+DL-2274,Partner Referral,North America,Logistics,Closed Lost,24000,0,2026-06-28,2026-08-27,Sofia_G
+DL-2275,Outbound SDR,MEA,Manufacturing,Closed Won,96000,0,2026-03-13,2026-05-16,David_T
+DL-2276,Partner Referral,Europe,E-Commerce,Proposal Sent,24000,10,2026-01-07,,Meera_V
+DL-2277,Paid Search,MEA,EdTech,Discovery,24000,10,2026-03-02,,Rohan_D
+DL-2278,Inbound Organic,North America,FinTech,Closed Lost,48000,0,2026-01-31,2026-04-25,Sofia_G
+DL-2279,Inbound Organic,APAC,HealthTech,Closed Lost,24000,0,2026-10-26,2027-01-21,Sofia_G
+DL-2280,Inbound Organic,Europe,FinTech,Proposal Sent,24000,0,2026-11-24,,Meera_V
+DL-2281,Inbound Organic,APAC,FinTech,Closed Won,150000,5,2026-01-09,2026-02-08,David_T
+DL-2282,Inbound Organic,MEA,E-Commerce,Closed Lost,12000,20,2026-08-18,2026-10-18,Meera_V
+DL-2283,Outbound SDR,MEA,FinTech,Proposal Sent,12000,15,2026-01-21,,Rohan_D
+DL-2284,Paid Search,North America,Logistics,Closed Lost,48000,0,2026-01-25,2026-04-10,Sofia_G
+DL-2285,Partner Referral,APAC,Manufacturing,Negotiation,6000,20,2026-01-10,,Rohan_D
+DL-2286,Outbound SDR,Europe,Logistics,Closed Lost,48000,5,2026-10-30,2027-01-02,David_T
+DL-2287,Inbound Organic,North America,Manufacturing,Closed Lost,24000,15,2026-08-04,2026-09-08,David_T
+DL-2288,Partner Referral,North America,Manufacturing,Closed Lost,24000,0,2026-06-05,2026-08-11,Sofia_G
+DL-2289,Paid Search,APAC,Logistics,Negotiation,48000,0,2026-08-08,,Rohan_D
+DL-2290,Paid Search,Europe,Manufacturing,Closed Won,96000,0,2026-02-03,2026-05-02,Sofia_G
+DL-2291,Inbound Organic,Europe,Logistics,Closed Lost,48000,5,2026-08-29,2026-11-04,David_T
+DL-2292,Outbound SDR,MEA,Manufacturing,Discovery,6000,0,2026-04-22,,David_T
+DL-2293,Inbound Organic,North America,Manufacturing,Closed Lost,150000,15,2026-04-04,2026-06-03,Sofia_G
+DL-2294,Product-Led,North America,Logistics,Closed Lost,48000,0,2026-08-08,2026-10-23,Meera_V
+DL-2295,Partner Referral,MEA,Manufacturing,Closed Won,24000,0,2026-10-14,2026-12-18,Meera_V
+DL-2296,Paid Search,APAC,HealthTech,Proposal Sent,6000,5,2026-06-29,,Meera_V
+DL-2297,Partner Referral,MEA,HealthTech,Closed Won,12000,15,2026-01-14,2026-02-28,Rohan_D
+DL-2298,Paid Search,MEA,HealthTech,Closed Won,150000,0,2026-11-10,2027-01-27,Meera_V
+DL-2299,Inbound Organic,APAC,EdTech,Discovery,150000,15,2026-10-05,,Meera_V
+DL-2300,Paid Search,MEA,EdTech,Closed Won,12000,10,2026-09-26,2026-10-26,Meera_V
+DL-2301,Partner Referral,Europe,E-Commerce,Discovery,24000,0,2026-05-26,,Sofia_G
+DL-2302,Inbound Organic,North America,FinTech,Closed Lost,12000,15,2026-11-17,2027-01-05,Rohan_D
+DL-2303,Partner Referral,MEA,FinTech,Negotiation,12000,25,2026-11-04,,Sofia_G
+DL-2304,Inbound Organic,Europe,Manufacturing,Closed Lost,24000,25,2026-08-20,2026-09-15,Meera_V
+DL-2305,Outbound SDR,APAC,Logistics,Discovery,24000,10,2026-01-26,,Sofia_G
+DL-2306,Outbound SDR,APAC,EdTech,Closed Won,24000,0,2026-02-08,2026-04-08,Sofia_G
+DL-2307,Partner Referral,APAC,Logistics,Closed Lost,24000,5,2026-08-21,2026-11-19,Rohan_D
+DL-2308,Outbound SDR,Europe,HealthTech,Closed Won,24000,10,2026-08-29,2026-10-10,Sofia_G
+DL-2309,Product-Led,APAC,Manufacturing,Closed Lost,6000,0,2026-11-04,2026-11-30,Rohan_D
+DL-2310,Paid Search,North America,E-Commerce,Closed Lost,12000,0,2026-11-06,2027-02-03,Rohan_D
+DL-2311,Product-Led,APAC,EdTech,Discovery,6000,0,2026-07-08,,Meera_V
+DL-2312,Product-Led,Europe,FinTech,Closed Won,48000,5,2026-03-25,2026-05-07,David_T
+DL-2313,Product-Led,Europe,E-Commerce,Discovery,6000,0,2026-11-03,,Rohan_D
+DL-2314,Partner Referral,APAC,HealthTech,Closed Lost,12000,10,2026-05-18,2026-06-08,David_T
+DL-2315,Outbound SDR,APAC,HealthTech,Closed Lost,12000,5,2026-11-25,2027-01-27,Sofia_G
+DL-2316,Outbound SDR,Europe,EdTech,Proposal Sent,12000,10,2026-05-31,,Meera_V
+DL-2317,Product-Led,North America,Manufacturing,Discovery,6000,5,2026-03-09,,Meera_V
+DL-2318,Inbound Organic,MEA,E-Commerce,Closed Won,48000,0,2026-06-04,2026-08-02,Rohan_D
+DL-2319,Paid Search,APAC,Logistics,Closed Lost,6000,10,2026-01-17,2026-02-03,Meera_V
+DL-2320,Product-Led,APAC,HealthTech,Negotiation,6000,20,2026-07-03,,Meera_V
+DL-2321,Product-Led,APAC,EdTech,Closed Lost,24000,15,2026-04-02,2026-06-27,Meera_V
+DL-2322,Product-Led,North America,Logistics,Negotiation,48000,0,2026-06-06,,Meera_V
+DL-2323,Product-Led,Europe,Manufacturing,Closed Lost,96000,5,2026-01-22,2026-02-07,Sofia_G
+DL-2324,Inbound Organic,Europe,Logistics,Discovery,12000,15,2026-02-07,,Rohan_D
+DL-2325,Partner Referral,APAC,EdTech,Closed Won,150000,5,2026-10-08,2027-01-08,Rohan_D
+DL-2326,Outbound SDR,APAC,E-Commerce,Closed Won,12000,10,2026-04-23,2026-07-14,Meera_V
+DL-2327,Inbound Organic,North America,FinTech,Proposal Sent,6000,10,2026-02-24,,Meera_V
+DL-2328,Partner Referral,Europe,HealthTech,Closed Lost,6000,15,2026-01-06,2026-02-27,Sofia_G
+DL-2329,Inbound Organic,MEA,E-Commerce,Closed Won,6000,0,2026-06-05,2026-06-26,Sofia_G
+DL-2330,Product-Led,Europe,HealthTech,Closed Won,12000,15,2026-07-14,2026-07-31,Rohan_D
+DL-2331,Product-Led,MEA,HealthTech,Closed Lost,24000,10,2026-06-19,2026-07-17,Rohan_D
+DL-2332,Outbound SDR,MEA,EdTech,Closed Won,6000,10,2026-07-08,2026-08-05,Meera_V
+DL-2333,Paid Search,MEA,E-Commerce,Closed Won,24000,0,2026-05-05,2026-05-23,Meera_V
+DL-2334,Paid Search,North America,Manufacturing,Closed Won,6000,0,2026-11-06,2027-01-06,Sofia_G
+DL-2335,Partner Referral,APAC,E-Commerce,Negotiation,24000,10,2026-08-14,,Sofia_G
+DL-2336,Inbound Organic,APAC,HealthTech,Proposal Sent,6000,15,2026-10-29,,David_T
+DL-2337,Partner Referral,North America,EdTech,Closed Lost,6000,5,2026-03-15,2026-04-24,Sofia_G
+DL-2338,Product-Led,MEA,E-Commerce,Closed Lost,150000,10,2026-05-28,2026-07-26,Meera_V
+DL-2339,Outbound SDR,North America,EdTech,Discovery,48000,20,2026-08-30,,David_T
+DL-2340,Inbound Organic,MEA,Manufacturing,Closed Lost,6000,5,2026-04-30,2026-07-07,Rohan_D
+DL-2341,Outbound SDR,North America,E-Commerce,Closed Lost,24000,0,2026-04-22,2026-05-07,Rohan_D
+DL-2342,Inbound Organic,Europe,HealthTech,Closed Lost,48000,0,2026-09-10,2026-09-25,Meera_V
+DL-2343,Inbound Organic,Europe,FinTech,Closed Lost,96000,10,2026-05-17,2026-07-15,Meera_V
+DL-2344,Partner Referral,Europe,Manufacturing,Closed Lost,24000,5,2026-08-16,2026-10-07,Rohan_D
+DL-2345,Product-Led,North America,HealthTech,Closed Lost,6000,20,2026-07-18,2026-10-02,Sofia_G
+DL-2346,Inbound Organic,Europe,FinTech,Closed Lost,12000,15,2026-10-24,2027-01-18,Sofia_G
+DL-2347,Paid Search,Europe,Manufacturing,Closed Lost,12000,20,2026-07-14,2026-09-12,Rohan_D
+DL-2348,Inbound Organic,Europe,Logistics,Proposal Sent,6000,0,2026-02-28,,Meera_V
+DL-2349,Paid Search,Europe,HealthTech,Closed Lost,6000,0,2026-02-25,2026-04-22,Sofia_G
+DL-2350,Product-Led,APAC,EdTech,Closed Won,48000,5,2026-01-24,2026-03-24,Meera_V

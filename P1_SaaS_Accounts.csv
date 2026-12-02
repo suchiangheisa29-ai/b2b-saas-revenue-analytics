@@ -1,0 +1,121 @@
+account_id,company_name,industry,region,plan_tier,acquisition_channel,signup_date,monthly_recurring_revenue_usd,seats_purchased,is_churned,churn_date,csm_owner
+ACC-1001,Client_001_Corp,E-Commerce,North America,Starter,Partner Referral,2025-01-21,670,12,0,,Elena_R
+ACC-1002,Client_002_Corp,EdTech,Europe,Growth,Outbound SDR,2026-01-21,2269,59,0,,Aarav_M
+ACC-1003,Client_003_Corp,Manufacturing,North America,Growth,Paid Search,2025-07-09,3547,18,0,,Liam_K
+ACC-1004,Client_004_Corp,HealthTech,North America,Starter,Product-Led,2025-11-12,566,6,0,,Liam_K
+ACC-1005,Client_005_Corp,HealthTech,Europe,Growth,Outbound SDR,2025-02-04,4056,57,1,2025-09-15,Priya_S
+ACC-1006,Client_006_Corp,Logistics,Europe,Starter,Paid Search,2025-06-11,801,13,0,,Liam_K
+ACC-1007,Client_007_Corp,EdTech,APAC,Enterprise,Inbound Organic,2026-01-15,11331,73,0,,Elena_R
+ACC-1008,Client_008_Corp,E-Commerce,APAC,Starter,Partner Referral,2026-05-14,1047,9,0,,Elena_R
+ACC-1009,Client_009_Corp,Manufacturing,North America,Enterprise,Partner Referral,2025-02-17,8104,99,0,,Aarav_M
+ACC-1010,Client_010_Corp,Manufacturing,Europe,Starter,Inbound Organic,2025-01-05,861,14,0,,Aarav_M
+ACC-1011,Client_011_Corp,EdTech,North America,Starter,Product-Led,2025-04-06,1142,8,0,,Liam_K
+ACC-1012,Client_012_Corp,Logistics,APAC,Starter,Partner Referral,2025-01-28,485,14,0,,Aarav_M
+ACC-1013,Client_013_Corp,E-Commerce,North America,Growth,Product-Led,2025-09-16,4175,57,0,,Elena_R
+ACC-1014,Client_014_Corp,Manufacturing,MEA,Enterprise,Paid Search,2025-08-21,6495,195,0,,Aarav_M
+ACC-1015,Client_015_Corp,EdTech,North America,Starter,Inbound Organic,2025-08-08,480,7,0,,Elena_R
+ACC-1016,Client_016_Corp,FinTech,APAC,Starter,Product-Led,2026-03-15,1109,8,1,2026-09-13,Liam_K
+ACC-1017,Client_017_Corp,E-Commerce,Europe,Starter,Partner Referral,2025-11-22,1008,8,0,,Liam_K
+ACC-1018,Client_018_Corp,HealthTech,APAC,Enterprise,Partner Referral,2026-05-04,6734,242,0,,Liam_K
+ACC-1019,Client_019_Corp,FinTech,Europe,Growth,Inbound Organic,2025-05-24,3134,16,0,,Priya_S
+ACC-1020,Client_020_Corp,E-Commerce,APAC,Enterprise,Partner Referral,2025-01-09,12158,118,0,,Elena_R
+ACC-1021,Client_021_Corp,Manufacturing,North America,Enterprise,Inbound Organic,2026-02-24,6648,157,1,2026-07-17,Priya_S
+ACC-1022,Client_022_Corp,Manufacturing,North America,Starter,Paid Search,2025-06-10,737,12,0,,Liam_K
+ACC-1023,Client_023_Corp,Manufacturing,Europe,Growth,Product-Led,2026-04-15,4235,23,0,,Liam_K
+ACC-1024,Client_024_Corp,EdTech,Europe,Growth,Paid Search,2026-04-26,3831,32,0,,Elena_R
+ACC-1025,Client_025_Corp,Manufacturing,MEA,Growth,Partner Referral,2025-10-07,4065,36,0,,Liam_K
+ACC-1026,Client_026_Corp,Manufacturing,North America,Starter,Outbound SDR,2026-07-20,722,14,0,,Elena_R
+ACC-1027,Client_027_Corp,FinTech,Europe,Growth,Paid Search,2026-06-22,3000,22,0,,Elena_R
+ACC-1028,Client_028_Corp,E-Commerce,North America,Growth,Paid Search,2026-02-04,4059,17,0,,Liam_K
+ACC-1029,Client_029_Corp,Manufacturing,North America,Growth,Outbound SDR,2025-05-30,2074,30,0,,Liam_K
+ACC-1030,Client_030_Corp,Manufacturing,North America,Starter,Paid Search,2025-01-05,663,7,0,,Elena_R
+ACC-1031,Client_031_Corp,Logistics,APAC,Enterprise,Outbound SDR,2025-04-30,6693,181,0,,Priya_S
+ACC-1032,Client_032_Corp,HealthTech,North America,Enterprise,Inbound Organic,2025-02-27,14204,80,1,2025-12-22,Aarav_M
+ACC-1033,Client_033_Corp,HealthTech,North America,Growth,Product-Led,2025-09-04,2080,44,0,,Liam_K
+ACC-1034,Client_034_Corp,FinTech,Europe,Starter,Product-Led,2026-03-08,1149,11,1,2026-08-14,Elena_R
+ACC-1035,Client_035_Corp,HealthTech,North America,Starter,Partner Referral,2025-11-21,622,8,0,,Priya_S
+ACC-1036,Client_036_Corp,FinTech,MEA,Growth,Outbound SDR,2026-03-03,2456,50,1,2026-07-07,Priya_S
+ACC-1037,Client_037_Corp,HealthTech,Europe,Starter,Product-Led,2025-07-15,1001,12,0,,Aarav_M
+ACC-1038,Client_038_Corp,E-Commerce,North America,Starter,Outbound SDR,2025-07-11,793,5,0,,Elena_R
+ACC-1039,Client_039_Corp,E-Commerce,North America,Enterprise,Inbound Organic,2026-06-09,8440,176,0,,Aarav_M
+ACC-1040,Client_040_Corp,FinTech,North America,Starter,Paid Search,2026-03-21,1098,7,1,2026-08-03,Aarav_M
+ACC-1041,Client_041_Corp,FinTech,North America,Starter,Product-Led,2026-04-29,424,14,1,2026-11-18,Liam_K
+ACC-1042,Client_042_Corp,Logistics,Europe,Starter,Outbound SDR,2025-08-23,562,5,0,,Priya_S
+ACC-1043,Client_043_Corp,EdTech,North America,Growth,Product-Led,2025-07-13,2916,37,0,,Liam_K
+ACC-1044,Client_044_Corp,EdTech,North America,Enterprise,Partner Referral,2025-09-09,8141,83,0,,Liam_K
+ACC-1045,Client_045_Corp,Logistics,North America,Starter,Product-Led,2025-08-08,572,13,0,,Liam_K
+ACC-1046,Client_046_Corp,FinTech,North America,Growth,Outbound SDR,2026-05-23,2004,31,0,,Aarav_M
+ACC-1047,Client_047_Corp,FinTech,North America,Enterprise,Inbound Organic,2026-06-16,14442,208,0,,Liam_K
+ACC-1048,Client_048_Corp,Logistics,North America,Starter,Outbound SDR,2025-12-24,411,8,0,,Priya_S
+ACC-1049,Client_049_Corp,E-Commerce,Europe,Starter,Inbound Organic,2025-02-10,939,13,0,,Aarav_M
+ACC-1050,Client_050_Corp,FinTech,North America,Enterprise,Outbound SDR,2025-09-13,10713,182,0,,Aarav_M
+ACC-1051,Client_051_Corp,E-Commerce,APAC,Growth,Product-Led,2025-03-04,3724,49,0,,Liam_K
+ACC-1052,Client_052_Corp,EdTech,MEA,Starter,Outbound SDR,2026-03-13,804,7,0,,Priya_S
+ACC-1053,Client_053_Corp,HealthTech,North America,Starter,Outbound SDR,2026-03-22,400,14,0,,Priya_S
+ACC-1054,Client_054_Corp,Manufacturing,APAC,Enterprise,Inbound Organic,2025-08-24,6077,149,0,,Priya_S
+ACC-1055,Client_055_Corp,Manufacturing,Europe,Growth,Partner Referral,2025-11-02,3650,53,0,,Elena_R
+ACC-1056,Client_056_Corp,FinTech,North America,Starter,Product-Led,2025-05-18,505,6,1,2025-09-28,Priya_S
+ACC-1057,Client_057_Corp,E-Commerce,North America,Starter,Paid Search,2025-04-21,1146,12,0,,Aarav_M
+ACC-1058,Client_058_Corp,E-Commerce,APAC,Enterprise,Outbound SDR,2025-03-02,9188,213,0,,Priya_S
+ACC-1059,Client_059_Corp,Manufacturing,North America,Starter,Partner Referral,2025-02-15,632,13,0,,Aarav_M
+ACC-1060,Client_060_Corp,HealthTech,APAC,Growth,Inbound Organic,2025-02-17,3897,30,0,,Liam_K
+ACC-1061,Client_061_Corp,EdTech,North America,Enterprise,Partner Referral,2025-03-19,13150,67,0,,Liam_K
+ACC-1062,Client_062_Corp,E-Commerce,North America,Enterprise,Inbound Organic,2025-10-01,6531,92,0,,Priya_S
+ACC-1063,Client_063_Corp,FinTech,APAC,Growth,Paid Search,2026-04-19,2754,19,0,,Liam_K
+ACC-1064,Client_064_Corp,FinTech,Europe,Growth,Outbound SDR,2025-04-21,3658,52,0,,Elena_R
+ACC-1065,Client_065_Corp,Manufacturing,North America,Growth,Paid Search,2026-01-12,3475,24,0,,Liam_K
+ACC-1066,Client_066_Corp,Logistics,MEA,Starter,Inbound Organic,2025-08-11,628,12,1,2026-05-09,Priya_S
+ACC-1067,Client_067_Corp,HealthTech,North America,Enterprise,Partner Referral,2025-10-27,11316,84,0,,Aarav_M
+ACC-1068,Client_068_Corp,E-Commerce,Europe,Growth,Outbound SDR,2025-05-19,3637,25,1,2025-10-02,Liam_K
+ACC-1069,Client_069_Corp,FinTech,APAC,Growth,Partner Referral,2025-11-17,2691,53,0,,Priya_S
+ACC-1070,Client_070_Corp,FinTech,North America,Starter,Partner Referral,2025-11-30,980,7,1,2026-08-19,Elena_R
+ACC-1071,Client_071_Corp,E-Commerce,North America,Growth,Product-Led,2025-09-27,2372,29,0,,Priya_S
+ACC-1072,Client_072_Corp,Manufacturing,APAC,Starter,Product-Led,2026-02-06,1148,10,1,2026-05-15,Liam_K
+ACC-1073,Client_073_Corp,EdTech,MEA,Growth,Partner Referral,2026-05-18,3692,21,0,,Liam_K
+ACC-1074,Client_074_Corp,Logistics,APAC,Growth,Partner Referral,2025-01-15,2971,44,1,2025-04-17,Aarav_M
+ACC-1075,Client_075_Corp,HealthTech,APAC,Starter,Partner Referral,2025-09-11,810,14,0,,Priya_S
+ACC-1076,Client_076_Corp,EdTech,Europe,Growth,Paid Search,2025-01-15,3400,42,0,,Liam_K
+ACC-1077,Client_077_Corp,Manufacturing,North America,Growth,Outbound SDR,2025-01-11,2293,28,1,2025-06-23,Priya_S
+ACC-1078,Client_078_Corp,Logistics,APAC,Starter,Product-Led,2026-04-05,1022,12,0,,Liam_K
+ACC-1079,Client_079_Corp,Logistics,North America,Growth,Inbound Organic,2026-02-09,4326,55,0,,Aarav_M
+ACC-1080,Client_080_Corp,FinTech,North America,Starter,Paid Search,2025-11-09,708,13,0,,Priya_S
+ACC-1081,Client_081_Corp,E-Commerce,North America,Starter,Partner Referral,2025-12-13,609,7,0,,Liam_K
+ACC-1082,Client_082_Corp,Manufacturing,North America,Starter,Outbound SDR,2025-10-12,900,9,0,,Elena_R
+ACC-1083,Client_083_Corp,FinTech,North America,Growth,Partner Referral,2025-12-26,1841,34,0,,Elena_R
+ACC-1084,Client_084_Corp,HealthTech,North America,Growth,Partner Referral,2025-10-13,1928,17,1,2025-12-30,Priya_S
+ACC-1085,Client_085_Corp,HealthTech,North America,Growth,Outbound SDR,2025-02-24,3420,38,1,2025-05-26,Elena_R
+ACC-1086,Client_086_Corp,Manufacturing,North America,Enterprise,Product-Led,2026-03-19,10954,156,0,,Liam_K
+ACC-1087,Client_087_Corp,Logistics,MEA,Growth,Product-Led,2025-04-30,2611,33,0,,Priya_S
+ACC-1088,Client_088_Corp,Logistics,APAC,Starter,Inbound Organic,2026-01-16,550,9,1,2026-04-14,Priya_S
+ACC-1089,Client_089_Corp,Manufacturing,APAC,Enterprise,Inbound Organic,2026-06-16,9491,163,0,,Elena_R
+ACC-1090,Client_090_Corp,FinTech,Europe,Enterprise,Inbound Organic,2025-02-28,7679,89,1,2025-09-03,Liam_K
+ACC-1091,Client_091_Corp,EdTech,North America,Starter,Outbound SDR,2026-03-18,677,9,1,2026-08-22,Aarav_M
+ACC-1092,Client_092_Corp,HealthTech,North America,Starter,Partner Referral,2026-01-13,416,13,1,2026-07-08,Liam_K
+ACC-1093,Client_093_Corp,FinTech,North America,Growth,Paid Search,2026-03-31,3272,17,0,,Liam_K
+ACC-1094,Client_094_Corp,Logistics,APAC,Starter,Partner Referral,2025-05-29,1092,10,1,2025-08-07,Liam_K
+ACC-1095,Client_095_Corp,Logistics,North America,Enterprise,Paid Search,2025-10-16,12479,218,0,,Priya_S
+ACC-1096,Client_096_Corp,HealthTech,Europe,Starter,Partner Referral,2025-08-05,1112,7,0,,Elena_R
+ACC-1097,Client_097_Corp,E-Commerce,MEA,Enterprise,Product-Led,2025-10-02,11667,121,0,,Liam_K
+ACC-1098,Client_098_Corp,EdTech,APAC,Growth,Product-Led,2025-12-05,2841,31,0,,Priya_S
+ACC-1099,Client_099_Corp,HealthTech,Europe,Growth,Inbound Organic,2026-06-22,1988,41,0,,Priya_S
+ACC-1100,Client_100_Corp,HealthTech,North America,Starter,Product-Led,2025-05-17,734,6,0,,Liam_K
+ACC-1101,Client_101_Corp,E-Commerce,Europe,Growth,Product-Led,2026-06-10,2114,18,0,,Liam_K
+ACC-1102,Client_102_Corp,EdTech,Europe,Starter,Product-Led,2026-06-11,582,6,1,2026-08-13,Aarav_M
+ACC-1103,Client_103_Corp,EdTech,North America,Growth,Partner Referral,2025-06-19,1810,44,1,2025-08-30,Aarav_M
+ACC-1104,Client_104_Corp,FinTech,North America,Growth,Paid Search,2026-01-12,3271,16,0,,Liam_K
+ACC-1105,Client_105_Corp,FinTech,North America,Growth,Product-Led,2025-05-26,3533,30,0,,Aarav_M
+ACC-1106,Client_106_Corp,Logistics,North America,Growth,Partner Referral,2025-03-02,3734,40,0,,Elena_R
+ACC-1107,Client_107_Corp,HealthTech,North America,Starter,Inbound Organic,2025-08-31,1059,14,0,,Elena_R
+ACC-1108,Client_108_Corp,FinTech,North America,Starter,Outbound SDR,2026-06-05,1172,7,0,,Aarav_M
+ACC-1109,Client_109_Corp,Manufacturing,APAC,Starter,Partner Referral,2025-03-30,559,13,0,,Elena_R
+ACC-1110,Client_110_Corp,FinTech,Europe,Growth,Partner Referral,2025-11-28,2420,39,0,,Liam_K
+ACC-1111,Client_111_Corp,EdTech,APAC,Starter,Product-Led,2026-03-30,650,5,1,2026-11-20,Elena_R
+ACC-1112,Client_112_Corp,E-Commerce,APAC,Growth,Inbound Organic,2025-02-09,4245,39,0,,Elena_R
+ACC-1113,Client_113_Corp,EdTech,Europe,Growth,Partner Referral,2025-12-29,4118,22,0,,Liam_K
+ACC-1114,Client_114_Corp,HealthTech,APAC,Enterprise,Product-Led,2025-12-29,12561,77,0,,Priya_S
+ACC-1115,Client_115_Corp,E-Commerce,North America,Starter,Partner Referral,2026-03-24,632,11,0,,Elena_R
+ACC-1116,Client_116_Corp,Logistics,North America,Growth,Partner Referral,2025-10-05,3584,27,1,2026-03-09,Aarav_M
+ACC-1117,Client_117_Corp,HealthTech,MEA,Growth,Product-Led,2025-04-30,1521,50,0,,Aarav_M
+ACC-1118,Client_118_Corp,HealthTech,North America,Starter,Outbound SDR,2025-03-20,428,6,1,2025-12-07,Aarav_M
+ACC-1119,Client_119_Corp,HealthTech,APAC,Starter,Paid Search,2025-06-06,888,10,0,,Liam_K
+ACC-1120,Client_120_Corp,E-Commerce,MEA,Enterprise,Partner Referral,2025-10-30,9116,195,0,,Liam_K
